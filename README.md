@@ -13,8 +13,8 @@ for the review of retained flow records:
 
 The repository also contains the streaming replay testbed, the evaluation harness (baselines,
 ablations, explanation stability, limitation probes, accountability), the **XFT-Bench** exporter and
-a Streamlit dashboard. The accompanying paper will be available as a preprint (link to follow); table
-and figure numbers below refer to it.
+a Streamlit dashboard. Table and figure numbers below refer to the accompanying paper; a citation will be
+added once it is published.
 
 ## Install
 
